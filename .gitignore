@@ -1,0 +1,19 @@
+# chaves e dados pessoais
+.env*
+!.env.example
+backups/
+memory/
+state.json
+logs/
+tmp/
+
+# modelo de voz (baixe pelo README)
+models/
+
+# arquivos gerados
+venv/
+.venv/
+__pycache__/
+*.pyc
+.pytest_cache/
+.DS_Store

@@ -1,0 +1,17 @@
+setuptools<81
+openai
+python-dotenv
+faster-whisper
+webrtcvad
+sounddevice
+numpy
+soundfile
+piper-tts
+pathvalidate
+
+# Painel de administração
+fastapi
+uvicorn
+
+# Testes
+pytest
